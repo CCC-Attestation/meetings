@@ -12,6 +12,7 @@ Meeting recordings [playlist](https://www.youtube.com/playlist?list=PLmfkUJc39uM
 
 | Date | Track | Presentation | Presenter | Materials |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 | emerging standards | TACRA: Trustworthy Acquisition of Credentials via Remote Attestation | Mark Novak (@TheBankster) | <ul><li>[slides](materials/MarkNovak_TACRA_20261201.pdf)</li></ul> |
 | 2026-10-20 | Information & data models for attestation | Intel Platform Ownership Endorsement (POE) CoRIM Profile | Mateusz Bronk (@mbronk-intc) | <ul><li>[slides](materials/MateuszBronk_POE_CoRIM_Profile.pdf)</li></ul> |
 | 2026-10-06 | Composite attesters | MetaPod | Lachlan Gunn (@LachlanGunn) | <ul><li>[slides](materials/LachlanGunn_MetaPod_20261006.pdf)</li></ul> |
 | 2026-09-22 | Information & data models for attestation | Arm CCA CoRIM Profile | Yogesh Deshpande (@yogeshbdeshpande) | <ul><li>[slides](materials/YogeshDeshpande_ArmCCA_CoRIM_Profile.pdf)</li></ul> |
